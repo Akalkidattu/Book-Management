@@ -1,0 +1,44 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "genre": "Fiction",
+      "publishedYear": "2000",
+      "status": "Available"
+    },
+    {
+      "id": "defb",
+      "title": "A Little Story",
+      "author": "Samuel C",
+      "genre": "Fiction",
+      "publishedYear": "2010",
+      "status": "Available"
+    },
+    {
+      "id": "1354",
+      "title": "The Rivers meet the Stars",
+      "author": "Mark Antony",
+      "genre": "Nonfiction",
+      "publishedYear": "2012",
+      "status": "Available"
+    },
+    {
+      "id": "fc60",
+      "title": "Forgotten City",
+      "author": "Robert. K.J",
+      "genre": "Fantasy",
+      "publishedYear": "1999",
+      "status": "Available"
+    },
+    {
+      "id": "3eaf",
+      "title": "Echoes Of Space",
+      "author": "Dr. Gribble",
+      "genre": "Science",
+      "publishedYear": "2022",
+      "status": "Issued"
+    }
+  ]
+}

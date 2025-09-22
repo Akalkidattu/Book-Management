@@ -1,0 +1,110 @@
+body {
+  background: linear-gradient(120deg, #f9ede4 0%, #f7f2ea 100%);
+  font-family: 'Georgia', serif;
+  color: #604020;
+  margin: 0;
+  padding: 0;
+}
+
+.premium-heading {
+  font-weight: 700;
+  color: #604020;
+  font-family: 'Georgia', serif;
+  letter-spacing: 1px;
+}
+
+.premium-dashboard-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 22px;
+  letter-spacing: 2px;
+  font-family: 'Georgia', serif;
+}
+
+.premium-card {
+  background: rgba(255, 252, 243, 0.96);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(119, 98, 66, 0.16);
+  padding: 32px 26px;
+  margin-bottom: 26px;
+}
+
+.premium-table-header {
+  background: linear-gradient(90deg, #786448, #eedc82);
+  color: #fff !important;
+  font-family: 'Georgia', serif;
+  font-size: 1.12rem;
+}
+
+.premium-table-row:hover {
+  background-color: #f9f7f2 !important;
+}
+
+.premium-btn-main {
+  background: linear-gradient(90deg, #786448 0%, #eedc82 100%);
+  color: #fff !important;
+  border-radius: 12px !important;
+  font-weight: 700;
+  padding-left: 28px !important;
+  padding-right: 28px !important;
+  box-shadow: 0 2px 10px rgba(110, 97, 67, 0.3);
+  transition: background 0.3s;
+}
+
+.premium-btn-main:hover {
+  background: linear-gradient(90deg, #604020 0%, #ccb974 100%);
+}
+
+.premium-btn-accent {
+  background: linear-gradient(270deg, #eedc82, #786448 70%);
+  color: #604020 !important;
+  font-weight: 700;
+  font-size: 1rem;
+  border-radius: 99px !important;
+  box-shadow: 0 2px 8px #eedc8233;
+}
+
+.premium-btn-accent:hover {
+  background: linear-gradient(270deg, #e6c979, #bfa363 90%);
+}
+
+.premium-btn-secondary {
+  background: #eee8dc !important;
+  color: #604020 !important;
+  font-weight: 700;
+  border-radius: 10px !important;
+}
+
+.premium-btn-secondary:hover {
+  background: #d9d4c3 !important;
+}
+
+.premium-dialog {
+  border-radius: 20px !important;
+  background-color: #fffefb !important;
+  box-shadow: 0 12px 40px #eedc8260 !important;
+  padding: 36px 28px !important;
+}
+
+.premium-snackbar {
+  font-family: 'Georgia', serif !important;
+  background-color: #604020 !important;
+  color: #fff !important;
+  font-weight: 600 !important;
+  box-shadow: 0 0 15px rgba(186,156,68,0.8);
+}
+
+.premium-input, .premium-label, .MuiInputBase-input, .MuiInputLabel-root {
+  font-family: 'Georgia', serif !important;
+  color: #604020 !important;
+}
+
+.premium-select {
+  font-family: 'Georgia', serif !important;
+  color: #604020 !important;
+}
+
+@media (max-width: 600px) {
+  .premium-card { padding: 16px !important; }
+  .premium-dashboard-title { font-size: 1.4rem; }
+}
